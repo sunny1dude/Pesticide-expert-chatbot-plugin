@@ -1,4 +1,4 @@
-# Pesticide-expert-chatbot-plugin
+# Pesticide-expert-chatbot-plugin for GPT
 This contains plugin files for the repository. 
 The link for reference files can be found on website https://ppqs.gov.in/
 # D.	Brief Description of the technology: 
