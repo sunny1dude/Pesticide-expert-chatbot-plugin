@@ -1,0 +1,44 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "author": {
+    "name": "sunny Arya"
+  },
+  "description": "An Indian agricultural pesticide recommendation assistant grounded in DPPQ&S registered-use references and ICAR biopesticide resources.",
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "capabilities": [
+          "skills"
+        ],
+        "category": "Education & Research",
+        "composerIcon": "./assets/app-icon.png",
+        "defaultPrompt": [
+          "Which pesticide use is listed for stem borer in paddy in the supplied DPPQ&S references?",
+          "Which registered bio-insecticide or bio-fungicide entries are listed for my crop and target?",
+          "Compare the supplied herbicide entries for weeds in transplanted rice and explain the source details."
+        ],
+        "developerName": "sunny Arya",
+        "displayName": "Pesticide Expert ChatBot",
+        "logo": "./assets/logo.png",
+        "longDescription": "A source-grounded Indian agricultural pesticide recommendation assistant. It searches the supplied Directorate of Plant Protection, Quarantine & Storage (DPPQ&S) registered-use reference PDFs and ICAR biopesticide compendium for crop-target-specific insecticide, fungicide, herbicide, bio-insecticide, bio-fungicide and plant growth regulator information. It recommends only uses supported by the supplied records and clearly explains source dates and limitations.",
+        "shortDescription": "Indian crop-wise pesticide recommendations from supplied DPPQ&S and ICAR references."
+      }
+    }
+  },
+  "keywords": [
+    "India",
+    "agriculture",
+    "pesticides",
+    "DPPQ&S",
+    "CIB&RC",
+    "insecticides",
+    "fungicides",
+    "herbicides",
+    "biopesticides",
+    "crop-wise recommendations",
+    "ICAR"
+  ],
+  "name": "gpt-955e8a038605bc7c97a41ce374188065",
+  "skills": "./skills",
+  "version": "0.3.6"
+}
