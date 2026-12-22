@@ -447,28 +447,3 @@ This approach prevents fabricated pesticide recommendations and maintains regula
 
 **My assessment:** These responses demonstrate the importance of three separate information layers in the Pesticide Expert ChatBot: official crop–pest recommendations, independently verified Indian commercial brands, and supplementary technical information from authoritative agricultural sources. A particularly important feature is its ability to say *I cannot verify this recommendation* rather than inventing a dose or registration.
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-# **Pesticide Expert ChatBot – Responses to 20 Queries**
-
