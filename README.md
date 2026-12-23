@@ -8,7 +8,7 @@ The work is intended for farmers, agricultural researchers, students, extension 
 
 # Annexure 1
 # Sample query and response as obtained from Pesticide Expert Chatbot
-#Query 1: What is suggested insecticide for the gundhi bug infestation in rice?
+# Query 1: What is suggested insecticide for the gundhi bug infestation in rice?
 # Response 1: For Gundhi bug (rice earhead bug) in paddy, the supplied DPPQ&S reference lists the following insecticide combination:
 Listed use
 Recommended insecticide combination
